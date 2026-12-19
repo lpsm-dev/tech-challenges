@@ -78,6 +78,14 @@ nix-shell
 - [Programming](./hubs/90-programming/)
 - [Security](./hubs/100-security/)
 
+### Historical COVID-era projects
+
+These offline labs use synthetic examples. Each retains its source license and documents the historical integration boundary. Run `task check` to verify the examples together.
+
+- [CSV snapshots and replica consistency](hubs/60-kubernetes/corona-tracker/)
+- [Stream replay and duplicate counts](hubs/80-observability/kafka-elastic-streaming/)
+- [Text cleanup and sentiment labels](hubs/10-ai/sentiment-analysis/)
+
 ## ➤ Versioning <a name="#-versioning"></a>
 
 Use `git log --oneline` to inspect the change history.
