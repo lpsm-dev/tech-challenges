@@ -1,0 +1,10 @@
+---
+pre-commit:
+  jobs:
+    - name: staged
+      run: task staged
+
+pre-push:
+  jobs:
+    - name: check
+      run: task check

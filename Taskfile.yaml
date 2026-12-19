@@ -39,6 +39,17 @@ tasks:
     cmds:
     - yamllint -c {{ .TASKFILE_DIR }}/.github/config/.yamllint.yaml .
 
+  hooks:
+    desc: Install local Git hooks
+    cmds:
+    - lefthook install
+
+  staged:
+    desc: Check staged changes for whitespace errors and secrets
+    cmds:
+    - git diff --cached --check
+    - gitleaks git --pre-commit --staged --redact --no-banner .
+
   check:
     desc: Run pull request checks locally
     cmds:

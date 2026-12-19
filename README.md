@@ -31,6 +31,8 @@
 
 ### Setup
 
+For local checks, install Task, Lefthook, Gitleaks, actionlint and Python 3. Run `task hooks` once per clone. Before each commit, `task staged` checks staged changes for whitespace errors and secrets. Before each push, `task check` runs the pull request checks.
+
 To configure your system for the development of this project, follow the steps below:
 
 - Clone the git repository to your local environment.
