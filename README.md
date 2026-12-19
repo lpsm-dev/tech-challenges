@@ -42,7 +42,7 @@ cut -d' ' -f1 .tool-versions | xargs -I{} sh -c 'asdf plugin add "$1"' -- {} && 
 ```
 
 - Follow the instructions after installing the tools in `.tool-versions` with `asdf`.
-- Run task from the root of the repository to see available commands. We use task in place of make for this project. See [Taskfile.yml](Taskfile.yml) for more information.
+- Run task from the root of the repository to see available commands. We use task in place of make for this project. See [Taskfile.yaml](Taskfile.yaml) for more information.
 
 ### Direnv
 
@@ -68,19 +68,19 @@ nix-shell
 
 ## ➤ Hubs <a name="#-hubs"></a>
 
-- [AI](./hubs/ai/)
-- [Blockchain](./hubs/blockchain/)
-- [Cloud](./hubs/cloud/)
-- [Database](./hubs/database/)
-- [Kubernetes](./hubs/kubernetes/)
-- [Monitoring](./hubs/monitoring/)
-- [Observability](./hubs/observability/)
-- [Programming](./hubs/programming/)
-- [Security](./hubs/security/)
+- [AI](./hubs/10-ai/)
+- [Blockchain](./hubs/20-blockchain/)
+- [Cloud](./hubs/30-cloud/)
+- [Database](./hubs/40-database/)
+- [Kubernetes](./hubs/60-kubernetes/)
+- [Monitoring](./hubs/70-monitoring/)
+- [Observability](./hubs/80-observability/)
+- [Programming](./hubs/90-programming/)
+- [Security](./hubs/100-security/)
 
 ## ➤ Versioning <a name="#-versioning"></a>
 
-To check the change history, please access the [**CHANGELOG.md**](CHANGELOG.md) file.
+Use `git log --oneline` to inspect the change history.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 

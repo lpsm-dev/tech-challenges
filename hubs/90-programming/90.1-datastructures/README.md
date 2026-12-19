@@ -1,3 +1,5 @@
+[Laboratório de lista estática em C](static-list/)
+
 # What is?
 
 Estrutura de dados é a maneira que utilizamos para organizar, gerenciar e armazenar dados de forma eficiente no mundo da computação. Elas são essenciais para criar algoritmos rápidos e poderosos, ajudando a gerir e a processar dados de forma otimizada.
