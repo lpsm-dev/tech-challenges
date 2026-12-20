@@ -31,6 +31,10 @@
 
 ### Setup
 
+For local checks, install Task, Lefthook, Gitleaks, actionlint and Python 3. Run `task hooks` once per clone. Before each commit, `task staged` checks staged changes for whitespace errors and secrets. Before each push, `task check` runs the pull request checks.
+
+Install Python 3, yamllint and the standalone Commitizen CLI (`uv tool install commitizen==4.2.1`). When migrating, back up any custom Git hooks and retire the legacy `commit-msg` hook before running `task hooks`. Lefthook checks staged JSON and YAML files, validates the commit message and checks commits ahead of `origin/main` before push. Keep that reference current with `git fetch origin main`.
+
 To configure your system for the development of this project, follow the steps below:
 
 - Clone the git repository to your local environment.
