@@ -37,6 +37,7 @@ tasks:
     - yamllint -c {{ .TASKFILE_DIR }}/.github/config/.yamllint.yaml .
 
   hooks:
+    aliases: [setup]
     desc: Install local Git hooks
     cmds:
     - lefthook install
@@ -44,15 +45,23 @@ tasks:
   staged:
     desc: Check staged changes for whitespace errors and secrets
     cmds:
+    - python3 -I .lefthook/check-commits.py staged
     - git diff --cached --check
     - gitleaks git --pre-commit --staged --redact --no-banner .
 
   check:
     desc: Run pull request checks locally
     cmds:
+    - python3 -I .github/tests/test-commit-checks.py
     - git diff --check
     - git diff --cached --check
     - if [ "${GITHUB_EVENT_NAME:-}" = pull_request ]; then git diff --check HEAD^1 HEAD; fi
     - actionlint .github/workflows/_task-check.yaml
     - git ls-files -z '*.py' | xargs -0 python3 -I -c 'import pathlib, sys; [compile(pathlib.Path(p).read_bytes(), p, "exec") for p in sys.argv[1:]]'
     - python3 -I -B -m doctest hubs/10-ai/sentiment-analysis/sentiment.py hubs/60-kubernetes/corona-tracker/snapshot.py hubs/80-observability/kafka-elastic-streaming/replay.py
+
+  gate:changed:
+    desc: Check the diff from a base and run the full local check (use -- --base REF to override origin/main)
+    cmds:
+    - python3 -I .lefthook/check-commits.py diff{{range .CLI_ARGS_LIST}} {{shellQuote .}}{{end}}
+    - task: check
