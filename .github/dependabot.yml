@@ -1,0 +1,9 @@
+---
+# Central synchronization owns the only workflow reference. The guessing example declares a crate dependency.
+version: 2
+updates:
+- package-ecosystem: cargo
+  directory: "/hubs/90-programming/90.6-rust/study/guessing"
+  schedule:
+    interval: weekly
+  open-pull-requests-limit: 2
