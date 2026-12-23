@@ -7,14 +7,11 @@ Explore engineering exercises by topic. Start with a small Python lab, then insp
 
 <!-- START_TABLE_OF_CONTENTS -->
 
-1\. [Tech Challenges](#tech-challenges)<br>
-&nbsp;&nbsp;&nbsp;1\.1. [1. Getting started](#1-getting-started)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1\.1.1. [1.1. Git hooks](#11-git-hooks)<br>
-&nbsp;&nbsp;&nbsp;1\.2. [2. Hubs](#2-hubs)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1\.2.1. [2.1. Historical COVID-era projects](#21-historical-covid-era-projects)<br>
-&nbsp;&nbsp;&nbsp;1\.3. [3. Documents](#3-documents)<br>
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+[1. Getting started](#1-getting-started)<br>
+&nbsp;&nbsp;&nbsp;[1.1. Git hooks](#11-git-hooks)<br>
+[2. Hubs](#2-hubs)<br>
+&nbsp;&nbsp;&nbsp;[2.1. Historical COVID-era projects](#21-historical-covid-era-projects)<br>
+[3. Documents](#3-documents)<br>
 
 <!-- END_TABLE_OF_CONTENTS -->
 
