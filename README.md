@@ -5,6 +5,8 @@
 
 Explore engineering exercises by topic. Start with a small Python lab, then inspect the data and operational assumptions behind each example.
 
+[CI](https://github.com/lpsm-dev/tech-challenges/actions/workflows/_task-check.yaml)
+
 <!-- START_TABLE_OF_CONTENTS -->
 
 [1. Getting started](#1-getting-started)<br>
