@@ -1,6 +1,6 @@
 # Contributing to Tech Challenges
 
-Start from `main` and create a branch for one exercise. Use the [setup instructions](README.md#getting-started) to run an existing lab first.
+Start from `main` and create a branch for one exercise. Use the [setup instructions](README.md#1-getting-started) to run an existing lab first.
 
 ## Add a reproducible exercise
 
